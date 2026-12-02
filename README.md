@@ -37,7 +37,8 @@ Add screenshots of your website here:
 
 ## Project Structure
 
-  coffee-shop-website/
+```text
+coffee-shop-website/
 │
 ├── index.html
 ├── about.html
@@ -61,6 +62,7 @@ Add screenshots of your website here:
 │   └── (all images used in the project)
 │
 └── README.md
+```
 
 ## Live Website
 
